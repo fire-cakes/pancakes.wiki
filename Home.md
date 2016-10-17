@@ -37,7 +37,12 @@ git remote add heroku https://git.heroku.com/full-stack-pancakes.git
 ## Pipeline
 We are using Travis CI and Heroku to cover our infrastructure needs.
 
-After you push to GitHub 
+After you push to GitHub, a build is initiated within Travis CI.
+You can view the status of this build [here](https://travis-ci.org/fire-cakes/pancakes/builds)
+
+If the build passes the test suite, an auto-deploy is then triggered inside of Heroku. It will take a few minutes before the changes are live. 
+
+
 
 ## Resources
 **[Writing Good Commit Messages](http://chris.beams.io/posts/git-commit/)**
