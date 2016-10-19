@@ -13,28 +13,6 @@ As the app grows, so too will the necessary knowledge base to contribute. As you
 - [Writing Commit Messages](#resources-1)  
 - [Lesser Known Git Commands](#resources-1)
 
-## Setting up repo with remotes
-Setting up the basic app is just a few quick steps from the command line.
-
-```
-# from command line cd to where you want to place the directory
-cd ~/Desktop/sample/parent/path
-# use mkdir new_dir_name if you want to add a new parent folder
-
-# clone the git repo
-git clone git@github.com:fire-cakes/pancakes.git
-	
-# cd into the new app directory
-cd pancakes
-
-# basics
-bundle install
-rake db:create
-	
-# add heroku as remote
-git remote add heroku https://git.heroku.com/full-stack-pancakes.git
-```
-
 ## Pipeline
 We are using Travis CI and Heroku to cover our infrastructure needs.
 
