@@ -5,7 +5,7 @@ As the app grows, so too will the necessary knowledge base to contribute. As you
 
 #Directory
 ### Basics
-- [Setting up repo with remotes](#setting-up-repo-with-remotes)
+- [[Setting up repo with remotes]]
 - [Pipeline](#pipeline)
 - [[Resolving a merge conflict]]
 
