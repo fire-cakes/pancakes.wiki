@@ -7,6 +7,7 @@ As the app grows, so too will the necessary knowledge base to contribute. As you
 ### Basics
 - [Setting up repo with remotes](#setting-up-repo-with-remotes)
 - [Pipeline](#pipeline)
+- [[Resolving a merge conflict]]
 
 ### Resources
 - [Writing Commit Messages](#resources-1)  
