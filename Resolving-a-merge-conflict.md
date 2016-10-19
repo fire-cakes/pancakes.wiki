@@ -29,7 +29,7 @@ git commit -m "Resolve merge conflict in ..."
 
 # push changes to git hub
 
-Push git push
+git push
 ```
 
 You should then be able to click the Green merge button.
