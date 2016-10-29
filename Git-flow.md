@@ -10,7 +10,7 @@ Quicklinks
 
 ###[Basic Git Workflow](#basic-git-workflow)
 * [For making a feature](#for-making-a-feature)
-* [For checking someone else's work](#For-checking-someone's-work)
+* [For checking someone else's work](#For-checking-someones-work)
 * [Trouble Shooting](#trouble-shooting)
 
 ##Resources
@@ -104,7 +104,7 @@ git push --set-upstream origin branch-name #if not branch already on origin
 You did it!
 ```
 
-##For checking someone else work
+##For checking someones work
 1. See which branch they are on
 
 This can be done **at the top** of any PR. in this message:
