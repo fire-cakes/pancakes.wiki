@@ -5,13 +5,14 @@ As the app grows, so too will the necessary knowledge base to contribute. As you
 
 #Directory
 ### Basics
-- [[Setting up repo with remotes]]
-- [Pipeline](#pipeline)
-- [[Resolving a merge conflict]]
-- [[Git flow]]
+* [[Setting up repo with remotes]]
+* [Pipeline](#pipeline)
+* [[Resolving a merge conflict]]
+* [[Git flow]]
+
 ### Resources
-- [Writing Commit Messages](#resources-1)  
-- [Lesser Known Git Commands](#resources-1)
+* [Writing Commit Messages](#resources-1)  
+* [Lesser Known Git Commands](#resources-1)
 
 ## Pipeline
 We are using Travis CI and Heroku to cover our infrastructure needs.
