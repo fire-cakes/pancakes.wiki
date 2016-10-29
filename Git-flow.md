@@ -9,6 +9,8 @@ In the ideal environment for this project all of us will have the following:
 
 Each interacts with one another. Think of them all as directories (folders) that have some things in common with them. The origin is home base and where the "real" things live. As branches take trips away from home, they will grow and evolve. When you are ready to share your code with the group, you put it in the origin and then others can pull it down, check it out and see how it operates--making changes and pushing it back to the origin as appropriate.
 
+Unlike the prework projects, we have continuous integration (CI) set up here. After your build passes CI, it will go straight to Heroku. As this is the case, there is **NEVER THE NEED** to do `git push heroku master`. If you find yourself doing so, something is wrong.  
+
 ##What does a `git push` do?
 Running a `git push` from the command line pushes the branch on your local machine to the origin IF there is an upstream branch. If there isn't git will give you command you the need to create one (`git push --set-upstream origin branch-name`).
 
@@ -99,5 +101,7 @@ rails s
 # go to localhost:3000 in your fav browser and the changes should be there
 ```
 
-**Note**
-If they aren't there is a chance your remote isn't set up correctly. This may because you set up the project differently than prescribed. This may have been due to a fork rather than a clone. See (this wiki)[/Setting-up-repo-with-remotes] for ideas to fix
+####Trouble Shooting
+If this isn't working for you, there is a chance your repo isn't properly configured. This may because you set up the project differently than prescribed. Perhaps you forked the project rather than cloning it...?
+
+See (this wiki)[/Setting-up-repo-with-remotes] for ideas to fix it.
