@@ -1,0 +1,90 @@
+#How do I check out something locally??
+It gets a little confusing quickly.
+
+##Background
+In the ideal environment for this project all of us will have the following:
+1. `local` dev environment on your computer 
+2. `origin` (GitHub)
+3. `heroku` (Heroku)
+
+Each interacts with one another. Think of them all as directories (folders) that have some things in common with them. The origin is home base and where the "real" things live. As branches take trips away from home, they will grow and evolve. When you are ready to share your code with the group, you put it in the origin and then others can pull it down, check it out and see how it operates--making changes and pushing it back to the origin as appropriate.
+
+##What does a `git push` do?
+Running a `git push` from the command line pushes the branch on your local machine to the origin IF there is an upstream branch. If there isn't git will give you command you the need to create one (`git push --set-upstream origin branch-name`).
+
+##What does `git pull` do?
+Running a `git pull` from the command line goes to the origin (github) and brings down the branches within that repo. In doing so it will get your local branches in step with what's going on in origin remote.
+[Here is more info](https://git-scm.com/docs/git-pull)  
+
+If that doesn't work go for a `git fetch` which grabs all branches on the server, regardless if you have them locally and are monitoring those branches OR NOT.
+
+To fetch a branch, you simply need to run:
+
+`git fetch origin`
+
+This will fetch all of the remote branches for you. With the remote branches in hand, you now need to check out the branch you are interested in, giving you a local working copy:
+
+###What does `git checkout` do?
+`git checkout` is the magic to get on that __other__ branch you are after. Running a git checkout changes the branch you are on. You can tell which branch you are on based on the prefix in your terminal.
+
+To see a list of all the branches you have access to run:
+
+`git branch`
+
+(See here for more info)[https://git-scm.com/docs/git-branch]
+
+## Branching off on your own
+You're on master but want to work on a different feature. A branch is a great sandbox for you to do so and won't affect any of the approved code that's made it to master. Creating one is easy peasy.
+
+From the command line run the following:
+`git checkout -b desired-branch-name`
+
+This will create a new branch and check it out all at once.
+In the terminal (ideally (iTerm2)[https://www.iterm2.com/]) you will then see you are on this fresh branch.
+
+```
+[path/to/pancakes][desired-branch-name]
+-- User! >
+```
+
+It is important to note that a branch is created from the branch you were just on. If you are working on a new independent feature, it is usually best to branch off of `master` to be safe.
+
+#Basic Git Workflow
+##For making a feature
+```
+# make sure you have the most up to date copy of master
+git fetch
+git pull
+git checkout master
+
+# make a new branch and move to it
+git checkout -b desired-branch-name
+
+# commit you changes
+git add -p
+y
+n
+y
+y
+git commit -m "Adds all the good stuff"
+
+# push your branch to GitHub
+git push
+git push --set-upstream origin branch-name #if not branch already on origin
+
+#use GitHub to make a PR!
+You did it!
+```
+
+##For checking someone else's work locally
+```
+# see which branch they are on
+This can be done at the top of any PR.
+
+
+
+# get the changes
+
+
+
+```
