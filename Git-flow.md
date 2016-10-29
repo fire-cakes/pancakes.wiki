@@ -1,5 +1,18 @@
-#How do I check out something locally??
-It gets a little confusing quickly.
+It gets a little confusing quickly. This is a quick wiki with the basics and breakout links only. 
+
+##Resources
+If you are feeling advanced, check out this (great post of lesser know git commands)[https://hackernoon.com/lesser-known-git-commands-151a1918a60#.rm0kwu92r].
+
+Please follow [these style guidelines](http://chris.beams.io/posts/git-commit/) for writing stellar commit messages. 
+
+You can configure git to use atom (or sublime) rather than vim and the command line if that'd make it more user friendly to do so!
+
+Do so by running the following line from your terminal:
+
+`git config --global core.editor "atom --wait"`
+
+[Read more about using atom and git together here](http://blog.atom.io/2014/03/13/git-integration.html)
+
 
 ##Background
 In the ideal environment for this project all of us will have the following:
