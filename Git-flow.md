@@ -1,7 +1,7 @@
 It gets a little confusing quickly. This is a quick wiki with the basics and breakout links only. 
 
 Quicklinks
-[Resources](#Resources)
+###[Resources](#Resources)
 ###[Background](#Background)
 * [git push](#what-does-git-push-do)
 * [git pull](#what-does-git-pull-do)
