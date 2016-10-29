@@ -3,9 +3,9 @@ It gets a little confusing quickly.
 
 ##Background
 In the ideal environment for this project all of us will have the following:
-1. `local` dev environment on your computer 
-2. `origin` (GitHub)
-3. `heroku` (Heroku)
+- `local` dev environment on your computer 
+- `origin` (GitHub)
+- `heroku` (Heroku)
 
 Each interacts with one another. Think of them all as directories (folders) that have some things in common with them. The origin is home base and where the "real" things live. As branches take trips away from home, they will grow and evolve. When you are ready to share your code with the group, you put it in the origin and then others can pull it down, check it out and see how it operates--making changes and pushing it back to the origin as appropriate.
 
@@ -24,7 +24,7 @@ To fetch a branch, you simply need to run:
 
 This will fetch all of the remote branches for you. With the remote branches in hand, you now need to check out the branch you are interested in, giving you a local working copy:
 
-###What does `git checkout` do?
+##What does `git checkout` do?
 `git checkout` is the magic to get on that __other__ branch you are after. Running a git checkout changes the branch you are on. You can tell which branch you are on based on the prefix in your terminal.
 
 To see a list of all the branches you have access to run:
@@ -77,14 +77,27 @@ You did it!
 ```
 
 ##For checking someone else's work locally
+1. See which branch they are on
+
+This can be done **at the top** of any PR. in this message:
+`user wants to merge 4 commits into master from features/branch-name`
+
+2. Get the changes into your local dev environment
+Run the following commands
 ```
-# see which branch they are on
-This can be done at the top of any PR.
-
-
-
-# get the changes
-
-
-
+git fetch
+git pull
 ```
+
+3. Checkout the branch the changes are in
+`git checkout branch-name-listed-in-PR`
+
+4. Fire up a rails server and test away
+```
+rails s
+
+# go to localhost:3000 in your fav browser and the changes should be there
+```
+
+**Note**
+If they aren't there is a chance your remote isn't set up correctly. This may because you set up the project differently than prescribed. This may have been due to a fork rather than a clone. See (this wiki)[/Setting-up-repo-with-remotes] for ideas to fix
