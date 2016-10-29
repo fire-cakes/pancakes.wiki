@@ -1,17 +1,17 @@
 It gets a little confusing quickly. This is a quick wiki with the basics and breakout links only. 
 
 Quicklinks
--[Resources](#Resources)
--[Background](#Background)
---[git push](#what-does-git-push-do)
---[git pull](#what-does-git-pull-do)
---[git checkout](#what-does-git-checkout-do)
---[making a branch](#branching-off-on-your-own)
+[Resources](#Resources)
+*[Background](#Background)
+** [git push](#what-does-git-push-do)
+** [git pull](#what-does-git-pull-do)
+** [git checkout](#what-does-git-checkout-do)
+** [making a branch](#branching-off-on-your-own)
 
--[Basic Git Workflow](#basic-git-workflow)
---[For making a feature](#for-making-a-feature)
---[For checking someone else's work](#For-checking-someone's-work)
---[Trouble Shooting](#trouble-shooting)
+[Basic Git Workflow](#basic-git-workflow)
+** [For making a feature](#for-making-a-feature)
+** [For checking someone else's work](#For-checking-someone's-work)
+** [Trouble Shooting](#trouble-shooting)
 
 ##Resources
 If you are feeling advanced, check out this [great post of lesser know git commands](https://hackernoon.com/lesser-known-git-commands-151a1918a60#.rm0kwu92r).
