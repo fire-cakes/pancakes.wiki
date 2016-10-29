@@ -1,7 +1,7 @@
 It gets a little confusing quickly. This is a quick wiki with the basics and breakout links only. 
 
 ##Resources
-If you are feeling advanced, check out this (great post of lesser know git commands)[https://hackernoon.com/lesser-known-git-commands-151a1918a60#.rm0kwu92r].
+If you are feeling advanced, check out this [great post of lesser know git commands](https://hackernoon.com/lesser-known-git-commands-151a1918a60#.rm0kwu92r).
 
 Please follow [these style guidelines](http://chris.beams.io/posts/git-commit/) for writing stellar commit messages. 
 
